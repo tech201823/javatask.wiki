@@ -15,4 +15,6 @@
 困ったときに使える
 ## gitの使い方
 * https://gitforwindows.org/
-windowsはここからインストールする。使い方はネットで「git 使い方」で出てきます。
+windowsはここからインストールする。
+* https://backlog.com/ja/git-tutorial/
+git使い方
